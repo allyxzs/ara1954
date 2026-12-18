@@ -1,0 +1,52 @@
+{
+  "dishes": [
+    {
+      "name": "Moqueca de peixe",
+      "price": 89,
+      "cost": 34,
+      "sold": 210
+    },
+    {
+      "name": "Feijoada completa",
+      "price": 64,
+      "cost": 22,
+      "sold": 340
+    },
+    {
+      "name": "Risoto de cogumelos",
+      "price": 72,
+      "cost": 26,
+      "sold": 95
+    },
+    {
+      "name": "Frango grelhado",
+      "price": 48,
+      "cost": 21,
+      "sold": 300
+    },
+    {
+      "name": "Salmão com maracujá",
+      "price": 98,
+      "cost": 52,
+      "sold": 80
+    },
+    {
+      "name": "Escondidinho de carne seca",
+      "price": 58,
+      "cost": 24,
+      "sold": 260
+    },
+    {
+      "name": "Salada caesar",
+      "price": 42,
+      "cost": 15,
+      "sold": 150
+    },
+    {
+      "name": "Petit gâteau",
+      "price": 36,
+      "cost": 11,
+      "sold": 190
+    }
+  ]
+}
